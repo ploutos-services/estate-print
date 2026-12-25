@@ -1,4 +1,4 @@
-/*! @ploutosservices/estate-print 1.0.0 | source fc359c0 | Apache-2.0 | see NOTICE */
+/*! @ploutosservices/estate-print 1.1.0 | source 10058aa | Apache-2.0 | see NOTICE */
 @media print {
   .estate-bar,
   .estate-sidenav,
@@ -11,9 +11,20 @@
   body {
     background: #ffffff !important;
   }
-  a {
-    color: inherit;
-    text-decoration: none;
+  .estate-table-box,
+  .estate-table-scroll {
+    overflow: visible !important;
+    max-height: none !important;
+  }
+  .estate-table {
+    max-width: 100% !important;
+  }
+  .estate-table :is(th, td) {
+    overflow-wrap: break-word;
+  }
+  a[href] {
+    color: rgb(29 78 216) !important;
+    text-decoration: underline !important;
   }
 }
 @page {
@@ -22,6 +33,6 @@
     content: "Page " counter(page) " of " counter(pages);
     font-family: system-ui, sans-serif;
     font-size: 8pt;
-    color: #475569;
+    color: rgb(71 85 105);
   }
 }
